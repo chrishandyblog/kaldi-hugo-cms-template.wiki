@@ -1,1 +1,1 @@
-Can we link to pages easily and call them from the link thing?
+Can we [link to pages](https://github.com/handythinks/kaldi-hugo-cms-template/wiki) easily and call them from the link thing?
