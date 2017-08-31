@@ -1,0 +1,1 @@
+Can we link to pages easily and call them from the link thing?
